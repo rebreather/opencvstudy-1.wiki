@@ -29,7 +29,7 @@ int main()
 	return 0;
 }
 ```
-<img width="500" src="">
+<img width="500" src="https://github.com/rebreather/opencvstudy-1/blob/main/Images/%EC%9D%B4%EB%AF%B8%EC%A7%80%20%ED%9A%8C%EC%A0%84%20%EB%B3%80%ED%99%98-45%EB%8F%84.png">
 
 ### 2) 크기조정
 이미지의 크기를 원래 크기보다 크게, 또는 작게 만드는 변환
@@ -70,7 +70,7 @@ int main()
 
 }
 ```
-<img width="500" src="">
+<img width="500" src="https://github.com/rebreather/opencvstudy-1/blob/main/Images/%EC%9D%B4%EB%AF%B8%EC%A7%80%20%ED%81%AC%EA%B8%B0%20%EB%B3%80%ED%99%98.png">
 
 ### 3)이동 
 이미지의 모든 점을 같은 방향으로 같은 거리로 이동시키는 변환.
@@ -107,4 +107,4 @@ int main()
 
 }
 ```
-<img width="500" src="">
+<img width="500" src="https://github.com/rebreather/opencvstudy-1/blob/main/Images/%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EC%9D%B4%EB%8F%99%20%EB%B3%80%ED%99%98.PNG">
