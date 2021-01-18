@@ -68,3 +68,106 @@ int main()
 }
 ```
 <img width="500" src="https://github.com/Agratos/opencv-study-group1/blob/main/Images/labeling.PNG">
+
+### 3) 키보드 라벨링(글자 말고 버튼만)
+```
+#include <opencv2/opencv.hpp>
+#include <iostream>  
+#include <string> 
+
+using namespace cv;
+using namespace std;
+
+//Contour 영역 내에 텍스트를 쓰기 위해 사용함
+void setLabel(Mat& image, string str, vector<Point> contour)
+{
+    int fontface = FONT_HERSHEY_SIMPLEX;
+    double scale = 0.5;
+    int thickness = 1;
+    int baseline = 0;
+
+    Size text = getTextSize(str, fontface, scale, thickness, &baseline);
+    Rect r = boundingRect(contour);
+
+    Point pt(r.x + ((r.width - text.width) / 2), 
+        r.y + ((r.height + text.height) / 2));
+
+    rectangle(image, pt + Point(0, baseline), pt + Point(text.width,
+        -text.height), CV_RGB(200, 200, 200), FILLED);
+    putText(image, str, pt, fontface, scale, CV_RGB(0, 0, 0), thickness, 8);
+}
+
+
+
+int main(int, char**)
+{
+    Mat img_color, img_result, img_gray;
+ 
+    //이미지를 불러와 그레이 스케일로 변환
+    img_color = imread("test.jpeg", IMREAD_COLOR);
+    cvtColor(img_color, img_gray, COLOR_BGR2GRAY);
+
+    //바이너리 이미지로 변환
+    Mat binary_image;
+    threshold(img_gray, img_gray, 30, 255, THRESH_BINARY_INV | THRESH_OTSU);
+
+    //컨투어를 찾기
+    vector<vector<Point> > contours;
+    findContours(img_gray, contours, RETR_EXTERNAL, CHAIN_APPROX_SIMPLE);
+
+
+    vector<Point2f> approx;
+    img_result = img_color.clone();
+
+    for (size_t i = 0; i < contours.size(); i++)
+    { 
+        //contour를 근사화
+        approxPolyDP(Mat(contours[i]), approx, 
+            arcLength(Mat(contours[i]), true)*0.005, true);
+
+        //도형 외곽에 컨투어 그려주기
+        int size = approx.size();
+        line(img_result, approx[0], approx[approx.size() - 1], 
+            Scalar(0, 255, 0), 3);
+
+        for (int k = 0; k < size - 1; k++)
+            line(img_result, approx[k], approx[k + 1], 
+                Scalar(0, 255, 0), 3);
+
+        //도형을 판정하여 라벨을 컨투어 영역에 적어줌
+        if (isContourConvex(Mat(approx)))
+        {
+            if (size == 3)
+                setLabel(img_result, "triangle", contours[i]); 
+
+            else if (size == 4) 
+                setLabel(img_result, "rectangle", contours[i]); 
+
+            else if (size == 5) 
+                setLabel(img_result, "pentagon", contours[i]); 
+
+            else if (size == 6) 
+                setLabel(img_result, "hexagon", contours[i]);  
+
+            else if (size == 10) 
+                setLabel(img_result, "decagon", contours[i]);    
+            else 
+                setLabel(img_result, to_string(approx.size()), contours[i]);
+        }
+
+        //위 조건에 해당 안되는 경우는 찾아낸 꼭지점 개수를 표시
+        else setLabel(img_result, to_string(approx.size()), contours[i]);
+        
+
+    }
+
+    imshow("original", img_color);
+    imshow("result", img_result);
+
+
+    waitKey(0);
+
+
+    return 0;
+}
+```
