@@ -171,3 +171,4 @@ int main(int, char**)
     return 0;
 }
 ```
+![키보드 라벨링 C++](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%81%20cpp.PNG)
