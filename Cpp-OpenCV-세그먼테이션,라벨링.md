@@ -70,6 +70,7 @@ int main()
 <img width="500" src="https://github.com/Agratos/opencv-study-group1/blob/main/Images/labeling.PNG">
 
 ### 3) 키보드 라벨링(글자 말고 버튼만)
+이미지를 불러와 그레이 스케일로 변환 후, 이진화하여 바이너리 이미지로 변환한다. 바이너리 이미지로부터 컨투어를 검출하여 도형을 구성하는 컨투어를 직선으로 근사화 시킨 후, 근사화된 엣지의 개수로 어떤 도형인지 인식하여 컨투어 내부에 해당 도형을 적어준다.
 ```
 #include <opencv2/opencv.hpp>
 #include <iostream>  
