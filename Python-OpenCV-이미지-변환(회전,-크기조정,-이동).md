@@ -58,6 +58,8 @@ cv.waitKey(0)
 cv.destroyAllWindows()
 ```
 
+![크기조정](https://user-images.githubusercontent.com/63354931/104878313-08f6db80-599f-11eb-8d54-48c90eb36484.PNG)
+
 ### 3)이동 
 이미지의 모든 점을 같은 방향으로 같은 거리로 이동시키는 변환.
 이동 행렬을 작성한 후, warpAffine함수를 사용하여 이미지에 적용함.
@@ -84,3 +86,4 @@ cv.imshow("translation", img_translation)
 cv.waitKey(0)
 cv.destroyAllWindows()
 ```
+![이동](https://user-images.githubusercontent.com/63354931/104878314-0ac09f00-599f-11eb-8e79-5a532cdf12e7.PNG)
