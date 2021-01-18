@@ -129,3 +129,4 @@ for cnt in contours:
 cv.imshow('result', img_color)
 cv.waitKey(0)
 ```
+![Python 키보드 라벨링](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%81%20%ED%8C%8C%EC%9D%B4%EC%8D%AC.PNG)
