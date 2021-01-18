@@ -25,6 +25,8 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
 
+![회전](https://user-images.githubusercontent.com/63354931/104878206-dd73f100-599e-11eb-98e6-48e6f9320101.PNG)
+
 ### 2) 크기조정
 이미지의 크기를 원래 크기보다 크게, 또는 작게 만드는 변환
 ```
