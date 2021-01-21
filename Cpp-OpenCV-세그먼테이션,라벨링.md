@@ -72,6 +72,7 @@ int main()
 ### 3) 키보드 라벨링
 ![키보드 라벨링 1](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%811.png)
 ![키보드 라벨링2](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%812.PNG)
+![키보드3 원본 ](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbSNthf%2FbtqUczu8Inr%2F5UID1Zg5pVaV8ntDULg6YK%2Fimg.png)
 ![키보드 라벨링3](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%813.PNG)
 
 
