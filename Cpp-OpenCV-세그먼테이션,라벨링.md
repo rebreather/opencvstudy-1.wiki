@@ -70,6 +70,9 @@ int main()
 <img width="500" src="https://github.com/Agratos/opencv-study-group1/blob/main/Images/labeling.PNG">
 
 ### 3) 키보드 라벨링
+![키보드 라벨링 1](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%811.png)
+![키보드 라벨링2](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%812.PNG)
+![키보드 라벨링3](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%813.PNG)
 
 
 
