@@ -184,4 +184,4 @@ int main(int, char**)
 
 Epilson 값을 높였을 때
 ##### Epilson : 근사 정확도, 오차 범위
-![오차 범위 높였을 때 ](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%EB%8F%84%ED%98%95%EC%9D%B8%EC%8B%9D%20cpp%20%EA%B7%BC%EC%82%BF%EA%B0%92%20%EC%A0%95%ED%99%95%EB%8F%84%20%EB%82%AE%EC%B6%A4.PNG)
+![](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%EB%8F%84%ED%98%95%EC%9D%B8%EC%8B%9D%20cpp%20%EA%B7%BC%EC%82%BF%EA%B0%92%20%EC%A0%95%ED%99%95%EB%8F%84%20%EB%82%AE%EC%B6%A42.PNG)
