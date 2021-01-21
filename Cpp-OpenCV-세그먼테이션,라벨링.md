@@ -180,4 +180,8 @@ int main(int, char**)
     return 0;
 }
 ```
-![키보드 라벨링 C++](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%9D%BC%EB%B2%A8%EB%A7%81%20cpp.PNG)
+![키보드 도형인식](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%82%A4%EB%B3%B4%EB%93%9C%20%EB%8F%84%ED%98%95%EC%9D%B8%EC%8B%9D%20cpp.PNG)
+
+Epilson 값을 높였을 때
+#### Epilson : 근사 정확도, 오차 범위
+![오차 범위 높였을 때 ](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%EB%8F%84%ED%98%95%EC%9D%B8%EC%8B%9D%20cpp%20%EA%B7%BC%EC%82%BF%EA%B0%92%20%EC%A0%95%ED%99%95%EB%8F%84%20%EB%82%AE%EC%B6%A4.PNG)
