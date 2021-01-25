@@ -41,3 +41,5 @@ while(cap.isOpened()):
 cap.release()
 cv2.destroyAllWindows()
 ```
+![파이썬 큐알코드 인식](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%ED%81%90%EC%95%8C%EC%BD%94%EB%93%9C%20%EC%9D%B8%EC%8B%9D.png)
+![파이썬 큐알코드 인식 터미널 창 ](https://github.com/rebreather/opencvstudy-1/blob/main/Images/%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%ED%81%90%EC%95%8C%EC%BD%94%EB%93%9C%20%EC%9D%B8%EC%8B%9D%20-%20%ED%84%B0%EB%AF%B8%EB%84%90%EC%B0%BD.PNG)
