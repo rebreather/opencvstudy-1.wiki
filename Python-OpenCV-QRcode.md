@@ -1,6 +1,8 @@
 ### 1) 캠을 이용해 QR code 인식하기
 먼저 cmd 창을 켜 pip install pyzbar 명령어를 입력해 pyzbar을 설치한다.
+pyzbar : zbar 라이브러리를 이용하여 파이썬에서 큐알코드를 읽는다.
 참조 사이트 : https://github.com/kairess/qrcode_barcode_detection/blob/master/video.py
+
 ```
 import pyzbar.pyzbar as pyzbar
 import cv2
@@ -9,7 +11,7 @@ cap = cv2.VideoCapture(0)
 
 i = 0
 while(cap.isOpened()):
-  ret, img = cap.read()
+  ret, img = cap.read() #계속 캡쳐 시작
 
   if not ret:
     continue
