@@ -1,4 +1,4 @@
-### 1) QR code 인식하기
+### 1) 캠을 이용해 QR code 인식하기
 먼저 cmd 창을 켜 pip install pyzbar 명령어를 입력해 pyzbar을 설치한다.
 참조 사이트 : https://github.com/kairess/qrcode_barcode_detection/blob/master/video.py
 ```
