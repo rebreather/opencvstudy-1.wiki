@@ -1,4 +1,4 @@
-### 1) 큐알코드 인식하기
+### 1) 왜곡된 QR코드 이미지 인식하기
 참조 사이트 : https://learnopencv.com/opencv-qr-code-scanner-c-and-python/
 ```
 #include <opencv2/objdetect.hpp>
@@ -49,3 +49,8 @@ int main(int argc, char* argv[])
         cout << "QR Code not detected" << endl;
 }
 ```
+![cpp 큐알코드 인식](https://github.com/rebreather/opencvstudy-1/blob/main/Images/cpp%20%ED%81%90%EC%95%8C%EC%BD%94%EB%93%9C%20%EC%9D%B8%EC%8B%9D.PNG )
+![cpp 큐알코드 인식2](https://github.com/rebreather/opencvstudy-1/blob/main/Images/cpp%20%ED%81%90%EC%95%8C%EC%BD%94%EB%93%9C%20%EC%9D%B8%EC%8B%9D2.PNG)
+
+### 2)인식 실패
+![인식 실패](https://github.com/rebreather/opencvstudy-1/blob/main/Images/cpp%20%ED%81%90%EC%95%8C%EC%BD%94%EB%93%9C%20%EC%9D%B8%EC%8B%9D%20%EC%8B%A4%ED%8C%A8.PNG)
