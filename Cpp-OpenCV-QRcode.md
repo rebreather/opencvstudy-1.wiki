@@ -1,4 +1,5 @@
 ### 1) 큐알코드 인식하기
+참조 사이트 : https://learnopencv.com/opencv-qr-code-scanner-c-and-python/
 ```
 #include <opencv2/objdetect.hpp>
 #include <opencv2/imgcodecs.hpp>
