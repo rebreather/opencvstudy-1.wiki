@@ -1,4 +1,4 @@
-### ✔ 1주차 : 라이브러리 설치, 여러가지 인물 사진을 이용해서 얼굴 인식 하기.
+### ✔ 1주차 : 라이브러리 설치, 여러가지 인물 사진을 이용해서 얼굴 인식, 랜드마크 하기.
 
 ### 1. dlib와 CMAKE 설치
 방법 참조 : https://sulastri.tistory.com/3
@@ -35,6 +35,7 @@ for face in faces:
 cv2.imshow("Originial", imgOriginal)
 cv2.waitKey(0)
 ```
+### 얼굴 인식
 <img width="270" height="310" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fx5pqn%2FbtqVCcSIaO5%2FDWnKkxebAEOGARgH4Yeevk%2Fimg.png">
 <img width="400" height="230" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbsyJo1%2FbtqVzRnWNgv%2FmyTr5MYy5ttkKDyJGcrw01%2Fimg.png">
 
