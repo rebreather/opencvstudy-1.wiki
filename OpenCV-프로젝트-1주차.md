@@ -45,3 +45,6 @@ cv2.putText(imgOriginal,str(n),(x,y-10),cv2.FONT_HERSHEY_COMPLEX_SMALL,0.8,(0,0,
 
 ### 얼굴 랜드마크, 넘버링
 <img width="300" height="330" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FboIeSR%2FbtqVAHST6QF%2Fiff1uPijbQ1ll6XQ96woE1%2Fimg.png"> <img width="300" height="330" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FCBX3k%2FbtqVCbsIahX%2F35dskV3tku12bGjRE1ldM0%2Fimg.png">
+
+### 참고 사이트
+https://www.murtazahassan.com/courses/opencv-projects/lesson/lesson-6/
