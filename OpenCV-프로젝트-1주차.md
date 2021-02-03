@@ -25,4 +25,4 @@ for face in faces:
 cv2.imshow("Originial", imgOriginal)
 cv2.waitKey(0)
 ```
-![모델 사진](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F33DCB%2FbtqVFA6NEDH%2FgJmzpB4asCkvJSPGXYqmhk%2Fimg.jpg)
+<img width="250" height="250" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fx5pqn%2FbtqVCcSIaO5%2FDWnKkxebAEOGARgH4Yeevk%2Fimg.png">
