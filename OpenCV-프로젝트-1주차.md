@@ -9,13 +9,14 @@ import cv2
 import numpy as np
 import dlib
  
-img = cv2.imread('1.jpg')
+img = cv2.imread('1.jpg') #이미지 불러오기
 img = cv2.resize(img,(0,0),None,0.6,0.6)
 imgOriginal = img.copy()
-
-detector = dlib.get_frontal_face_detector() #dlib 라이브러리에서 get_frontal_face_detector () 함수를 사용
+```
+랜드마크를 하기 위해서는 dlib 라이브러리에서 predictor 클래스를 사용한다. predictor는 얼굴의 부위를 정의하는 일련의 점 위치를 출력한다. 이 경우 shape_predictor_68_face_landmarks.dat 파일을 사용하여 68개의 얼굴 랜드 마크를 찾는다. 이 파일을 기본 디렉토리에 추가해야함.
+```
+detector = dlib.get_frontal_face_detector() #dlib 라이브러리에서 get_frontal_face_detector () 함수를 사용해서 얼굴 감지함
 predictor = dlib.shape_predictor("shape_predictor_68_face_landmarks.dat") 
-# 랜드마크를 하기 위해 dlib 라이브러리에서 predictor 클래스를 사용함.
 
 imgGray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) # 먼저 모델 사진을 그레이스케일로 바꾸고
 faces = detector(imgGray) # 얼굴을 감지한다. 
@@ -24,7 +25,7 @@ for face in faces:
     x1,y1 = face.left(),face.top()
     x2,y2 = face.right(),face.bottom() #직사각형에 대한 꼭지점
     imgOriginal=cv2.rectangle(img, (x1, y1), (x2, y2), (0, 255, 0), 1)
-    landmarks = predictor(imgGray,face)
+    landmarks = predictor(imgGray,face) # 감지된 얼굴에서 landmarks를 찾기위해 for loop에서 사용한다.
 
     for n in range(68):
         x = landmarks.part(n).x
