@@ -39,4 +39,4 @@ cv2.waitKey(0)
 <img width="400" height="230" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbsyJo1%2FbtqVzRnWNgv%2FmyTr5MYy5ttkKDyJGcrw01%2Fimg.png">
 
 ### 얼굴 랜드마크
-<img width="270" height="310" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FboIeSR%2FbtqVAHST6QF%2Fiff1uPijbQ1ll6XQ96woE1%2Fimg.png">
+<img width="290" height="310" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FboIeSR%2FbtqVAHST6QF%2Fiff1uPijbQ1ll6XQ96woE1%2Fimg.png">
