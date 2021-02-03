@@ -14,11 +14,11 @@ img = cv2.resize(img,(0,0),None,0.6,0.6)
 imgOriginal = img.copy()
 
 detector = dlib.get_frontal_face_detector() #dlib 라이브러리에서 get_frontal_face_detector () 함수를 사용
-predictor = dlib.shape_predictor("shape_predictor_68_face_landmarks.dat") #랜드마크 찾기 위해선 필요함
+predictor = dlib.shape_predictor("shape_predictor_68_face_landmarks.dat") 
+# 랜드마크를 하기 위해 dlib 라이브러리에서 predictor 클래스를 사용함.
 
-imgGray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) ##먼저 모델 사진을 그레이스케일로 바꾸고
-faces = detector(imgGray) #얼굴을 감지한다.
- 
+imgGray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) # 먼저 모델 사진을 그레이스케일로 바꾸고
+faces = detector(imgGray) # 얼굴을 감지한다. 
 
 for face in faces:
     x1,y1 = face.left(),face.top()
