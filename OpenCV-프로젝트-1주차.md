@@ -41,3 +41,6 @@ cv2.waitKey(0)
 
 ### 얼굴 랜드마크
 <img width="290" height="310" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FboIeSR%2FbtqVAHST6QF%2Fiff1uPijbQ1ll6XQ96woE1%2Fimg.png">
+
+### 넘버링
+<img width="290" height="310" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FCBX3k%2FbtqVCbsIahX%2F35dskV3tku12bGjRE1ldM0%2Fimg.png">
