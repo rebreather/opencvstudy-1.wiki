@@ -34,7 +34,10 @@ cv2.waitKey(0)
 <img width="400" height="230" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbsyJo1%2FbtqVzRnWNgv%2FmyTr5MYy5ttkKDyJGcrw01%2Fimg.png">
 
 
+
 ### 얼굴 인식 실패
+<img width="250" height="250" src="https://github.com/rebreather/opencvstudy-1/commit/907d92c826e8ecbc988e2d72ee5ac132daa5d238#diff-1bcc748731c0b7d5cfc60f68f70ea4d0b2340eb03d0cec01705558d023e273f9">
+<img width="250" height="330" src="https://github.com/rebreather/opencvstudy-1/commit/907d92c826e8ecbc988e2d72ee5ac132daa5d238#diff-396cc4b76ed4631031678d2005bfce84ded6d49b94ec5748dacf0fab16c23812">
 
 ### 참고 사이트
 https://www.murtazahassan.com/courses/opencv-projects/lesson/lesson-6/
