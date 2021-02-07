@@ -33,5 +33,8 @@ cv2.waitKey(0)
 <img width="270" height="310" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fx5pqn%2FbtqVCcSIaO5%2FDWnKkxebAEOGARgH4Yeevk%2Fimg.png">
 <img width="400" height="230" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbsyJo1%2FbtqVzRnWNgv%2FmyTr5MYy5ttkKDyJGcrw01%2Fimg.png">
 
+
+### 얼굴 인식 실패
+
 ### 참고 사이트
 https://www.murtazahassan.com/courses/opencv-projects/lesson/lesson-6/
