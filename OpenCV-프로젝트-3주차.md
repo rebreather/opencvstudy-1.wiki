@@ -42,7 +42,7 @@ for face in faces:
     myPoints = np.array(myPoints)
     #imgLeftEye = createBox(img, myPoints[36:42],3)   # 숫자 3은 잘린 사진의 스케일
     imgLips = createBox(img, myPoints[48:61])
-    cv2.imshow('LeftEyes', imgLips)
+    cv2.imshow('Lip', imgLips)
 
     print(myPoints)
 
