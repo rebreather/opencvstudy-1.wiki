@@ -52,9 +52,9 @@ cv2.waitKey(0)
 ```
 
 ### 결과 화면
-![1인 입술 추출 ](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/1%EC%9D%B8%20%EC%9E%85%EC%88%A0%20%EC%B6%94%EC%B6%9C.png)
-
-![단체 입술 추출](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EB%8B%A8%EC%B2%B4%20%EC%9E%85%EC%88%A0%20%EC%B6%94%EC%B6%9C.png)
+![추출](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EB%8B%A8%EC%B2%B4%EC%9E%85%EC%88%A0%EC%B6%94%EC%B6%9C2.png)
+![추출2](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EB%8B%A8%EC%B2%B4%EC%9E%85%EC%88%A0%EC%B6%94%EC%B6%9C1.png)
 
 ### 참조 링크
-https://www.murtazahassan.com/courses/opencv-projects/lesson/lesson-6/
+[얼굴셀렉코드](https://stackoverflow.com/questions/55569381/select-first-face-opencv-detectmultiscale-with-python)
+[참조](https://www.murtazahassan.com/courses/opencv-projects/lesson/lesson-6/)
