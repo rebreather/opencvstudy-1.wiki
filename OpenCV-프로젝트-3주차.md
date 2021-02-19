@@ -43,7 +43,7 @@ else:
                                                                              #숫자크기, 색, 숫자 두께
     myPoints = np.array(myPoints)
     #imgLeftEye = createBox(img, myPoints[36:42],3)   # 숫자 3은 잘린 사진의 스케일
-    imgLips = createBox(img, myPoints[48:61])
+    imgLips = createBox(img, myPoints[48:61]) #입술이 숫자 48부터 61까지임.
     cv2.imshow('Lip', imgLips)
 
     print(myPoints)
