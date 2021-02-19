@@ -51,6 +51,7 @@ cv2.imshow("Originial", imgOriginal)
 cv2.waitKey(0)
 ```
 ### 넘버링 결과 화면
+처음엔 모든 얼굴이 다 인식되어서 넘버링이 되었으나 원하는 얼굴만 인식, 넘버링 가능해짐
 ![넘버링 결과](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EC%9B%90%ED%95%98%EB%8A%94%20%EC%96%BC%EA%B5%B4%20%EB%84%98%EB%B2%84%EB%A7%81.png)
 
 ### 추출 결과 화면
