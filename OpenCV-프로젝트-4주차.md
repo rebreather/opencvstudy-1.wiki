@@ -13,7 +13,9 @@ def createBox(img,points,scale=5):
     x,y,w,h = bbox
     imgCrop = img[y:y+h, x:x+w] # 넘버링된 얼굴 부위를 img[]안에 숫자 범위로 이미지를 자를 수 있음
     imgCrop = cv2.resize(imgCrop,(0,0),None,scale,scale)
+
     cv2.imwrite(str(w) + str(h) + '_faces.jpg', imgCrop) #크롭된 이미지를 저장함
+
     return imgCrop
 
 
