@@ -38,3 +38,28 @@
 #### 얼굴 랜드마크
 <img width="330" height="310" src="https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EC%96%BC%EA%B5%B4%20%EB%9E%9C%EB%93%9C%EB%A7%88%ED%81%AC.PNG">
 <img width="300" height="320" src="https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EC%97%AC%EC%9E%90%20%EC%97%B0%EC%98%88%EC%9D%B8%20%EC%96%BC%EA%B5%B4%20%EB%9E%9C%EB%93%9C%EB%A7%88%ED%81%AC.PNG">
+
+
+### ✨ 3주차 - 얼굴 넘버링 하고 원하는 부분 추출해내기
+-----
+1.  랜드마크 한 얼굴에 넘버링을 함( 부위별로 숫자가 할당, 0부터 67까지)
+2. 
+  -턱선 = 0 ~ 16
+왼쪽 눈썹 = 17 ~ 21
+오른쪽 눈썹 = 22 ~ 26
+코 = 27 ~ 35
+왼쪽 눈 = 36 ~ 41
+오른쪽 눈 = 42 ~ 47
+입술 = 48 ~ 60
+입 열기 = 61-67
+
+3. 
+
+#### 넘버링 결과 화면
+처음엔 모든 얼굴이 다 인식되어서 넘버링이 되었으나 원하는 얼굴만 인식, 넘버링 가능해짐
+![전체인식](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EC%A0%84%EC%B2%B4%20%EC%9D%B8%EC%8B%9D%2C%20%EB%84%98%EB%B2%84%EB%A7%81.png)
+![부분인식](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EB%B6%80%EB%B6%84%20%EC%9D%B8%EC%8B%9D%2C%20%EB%84%98%EB%B2%84%EB%A7%81.png)
+
+#### 추출 결과 화면
+![추출](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EB%8B%A8%EC%B2%B4%EC%9E%85%EC%88%A0%EC%B6%94%EC%B6%9C2.png)
+![추출2](https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EB%8B%A8%EC%B2%B4%EC%9E%85%EC%88%A0%EC%B6%94%EC%B6%9C1.png)
