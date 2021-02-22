@@ -11,17 +11,26 @@
 #### 3주차 - 랜드마크한 얼굴에 넘버링
 #### 4주차 - 입술 필터 + 스티커 씌우기 -> 추출한 얼굴 부위를 저장함 (변경)
 
+
 ### ✨ 1주차 : 라이브러리 설치, 다양한 얼굴 엣지 검출(노인, 어린이, 어두운사진에서 etc)
 -----
 #### 1. dlib 설치
-2. ㄹ
+#### 2. ㄹ
+
+
 #### 얼굴 인식
 <img width="270" height="310" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fx5pqn%2FbtqVCcSIaO5%2FDWnKkxebAEOGARgH4Yeevk%2Fimg.png">
 <img width="400" height="230" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbsyJo1%2FbtqVzRnWNgv%2FmyTr5MYy5ttkKDyJGcrw01%2Fimg.png">
 <img width="270" height="230" src="https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EC%96%BC%EA%B5%B4%20%EA%B2%80%EC%B6%9C.PNG">
 
 
-### 얼굴 인식 실패
+#### 얼굴 인식 실패
+##### 측면 얼굴과 어두운 사진에서는 검출 되지 않음.
 <img width="250" height="250" src="https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%ED%95%A0%EB%A8%B8%EB%8B%88%20%EC%96%BC%EA%B5%B4%20%EA%B2%80%EC%B6%9C%20%EC%8B%A4%ED%8C%A8.PNG">
 <img width="250" height="330" src="https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EC%8A%A4%EC%9C%84%ED%8A%B8%ED%99%88%20%ED%8F%AC%EC%8A%A4%ED%84%B0%20%EC%96%BC%EA%B5%B4%20%EA%B2%80%EC%B6%9C%20%EC%8B%A4%ED%8C%A8.PNG">
-측면 얼굴과 어두운 사진에서는 잘 검출이 안되는거 같음.
+
+
+### ✨ 2주차 - 얼굴 랜드마크
+-----
+#### 1.
+#### 2.
