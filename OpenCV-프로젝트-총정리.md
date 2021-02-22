@@ -9,13 +9,13 @@
 * 1주차 - 라이브러리 설치, 다양한 얼굴 엣지 검출(노인, 어린이, 어두운사진에서 etc)
 * 2주차 - 얼굴 랜드마크
 * 3주차 - 랜드마크한 얼굴에 넘버링
-* 4주차 - 입술 필터 + 스티커 씌우기 -> 추출한 얼굴 부위를 저장함 (변경)#
+* 4주차 - 입술 필터 + 스티커 씌우기 -> 추출한 얼굴 부위를 저장함 (변경) #
 
    
 ### ✨ 1주차 : 라이브러리 설치, 다양한 얼굴 엣지 검출(노인, 어린이, 어두운사진에서 etc)
 -----
-1. dlib 설치# 2. detector = dlib.get_frontal_face_detector() #dlib 라이브러리에서 get_frontal_face_detector () 함수를 사용#
-3. shape_predictor 함수를 사용
+1. dlib 설치 # 2. detector = dlib.get_frontal_face_detector() #dlib 라이브러리에서 get_frontal_face_detector () 함수를 사용 #
+3. shape_predictor 함수를 사용 #
 
 
 #### 얼굴 인식
