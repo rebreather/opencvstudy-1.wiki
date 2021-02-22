@@ -32,5 +32,9 @@
 
 ### ✨ 2주차 - 얼굴 랜드마크
 -----
-#### 1.
-#### 2.
+1. shape_predictor 함수를 사용
+2. shape_predictor_68_face_landmarks.dat 파일 다운-> 랜드 마크를 찾기 위해서 필요함
+
+#### 얼굴 랜드마크
+<img width="330" height="310" src="https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EC%96%BC%EA%B5%B4%20%EB%9E%9C%EB%93%9C%EB%A7%88%ED%81%AC.PNG">
+<img width="300" height="320" src="https://github.com/rebreather/opencvstudy-1/blob/main/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9D%B4%EB%AF%B8%EC%A7%80/%EC%97%AC%EC%9E%90%20%EC%97%B0%EC%98%88%EC%9D%B8%20%EC%96%BC%EA%B5%B4%20%EB%9E%9C%EB%93%9C%EB%A7%88%ED%81%AC.PNG">
